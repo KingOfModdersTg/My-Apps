@@ -1,4 +1,4 @@
 {
-  "root": "on",
-  "tools": "on"
+  "root": "off",
+  "tools": "off"
 }
