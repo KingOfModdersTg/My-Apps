@@ -8,7 +8,7 @@
     "disabledReason": "Payment required."
   },
   {
-    "id": "*",
+    "id": "5a790abe3414db08",
     "key": "KeyV2",
     "expiresAt": "Lifetime",
     "allowOffline": true,
