@@ -12,7 +12,7 @@
     "key": "KeyV2",
     "expiresAt": "Lifetime",
     "allowOffline": true,
-    "revoked": false,
+    "revoked": true,
     "disabledReason": "Payment required."
   }
 ]
