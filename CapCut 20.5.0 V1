@@ -1,0 +1,18 @@
+[
+  {
+    "id": "*",
+    "key": "TestV1",
+    "expiresAt": "2026-12-30",
+    "allowOffline": true,
+    "revoked": false,
+    "disabledReason": "Payment required."
+  },
+  {
+    "id": "*",
+    "key": "TestV2",
+    "expiresAt": "2026-12-30",
+    "allowOffline": true,
+    "revoked": false,
+    "disabledReason": "Payment required."
+  }
+]
